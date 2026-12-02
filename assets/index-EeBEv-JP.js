@@ -379,7 +379,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         <p>Cocokkan roster, absensi, dan Live Attendance dalam satu kalender.</p>
         ${of()}
       </div>
-      <footer class="login-footer"><div class="login-privacy">${B("lock")} File dan hasil tersimpan secara privat di Supabase.</div>${Vn}</footer>
+      <footer class="login-footer"><div class="login-privacy">${B("lock")} </div>${Vn}</footer>
     </aside>
     <section class="login-main" aria-labelledby="login-title">
       <div class="login-card">
